@@ -1,7 +1,9 @@
+
+
 # JetBrains-Alfred-WorkFlow
 
 ### Crate Commend-Line Launcher
-Find Tool in the tool menu bar, then click Creat Commend-Line Launcher, and modify the address in the workflow to the path when it was created
+Find Tool in the tool menu bar, then click Create Commend-Line Launcher, and modify the address in the workflow to the path when it was created
 
 ### How To Use
 Drag the .workflow file into Alfred
